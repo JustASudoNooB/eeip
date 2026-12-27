@@ -1,0 +1,16 @@
+ticker,name,sector,is_financial
+RELIANCE,Reliance Industries,Energy,false
+TCS,Tata Consultancy Services,Information Technology,false
+INFY,Infosys,Information Technology,false
+HDFCBANK,HDFC Bank,Financial Services,true
+ICICIBANK,ICICI Bank,Financial Services,true
+SBIN,State Bank of India,Financial Services,true
+BAJFINANCE,Bajaj Finance,Financial Services,true
+HINDUNILVR,Hindustan Unilever,FMCG,false
+ITC,ITC,FMCG,false
+NESTLEIND,Nestle India,FMCG,false
+LT,Larsen & Toubro,Industrials,false
+MARUTI,Maruti Suzuki,Automobile,false
+SUNPHARMA,Sun Pharma,Healthcare,false
+TITAN,Titan Company,Consumer Durables,false
+ASIANPAINT,Asian Paints,Consumer Durables,false

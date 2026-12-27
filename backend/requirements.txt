@@ -1,0 +1,12 @@
+# Core (installed, tested)
+pydantic>=2.5
+pytest>=8.0
+# Phase 1 (data layer)
+fastapi
+uvicorn
+sqlalchemy
+apscheduler
+yfinance
+pandas
+pyarrow
+requests

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Company X-Ray</title>
+<meta name="claude:search" content="Explainable Equity Intelligence Platform (EEIP) shown as an X-ray reading room. Seven invented companies hang as full-body films, each bone is one measure from the accounts, and every finding opens to its evidence, its reason and its doubt. Includes sliders that change the accounts and take the film again.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="room">
+  <div class="top">
+    <div class="sign"><h1>Company X-ray</h1><p>Explainable Equity Intelligence Platform</p></div>
+    <p class="intro">You cannot see inside a company from its share price. This project reads the accounts the way a radiologist reads a film. Each bone is one measure, and each finding comes with its evidence and its doubt. Pick a patient, then press a bone.</p>
+    <p class="tag"><b>Training films.</b> These seven companies are invented. The rules reading them are the project's own.</p>
+  </div>
+  <div class="desk">
+    <nav class="queue" id="queue" aria-label="Patients"></nav>
+    <div class="box" id="box">
+      <div class="rail" aria-hidden="true"></div>
+      <div class="glass">
+        <figure class="film a"><canvas id="fA" role="img"></canvas><canvas id="pA" aria-hidden="true"></canvas></figure>
+        <figure class="film b"><canvas id="fB" role="img"></canvas><canvas id="pB" aria-hidden="true"></canvas></figure>
+      </div>
+      <div class="strip"><p id="hint"></p><button id="lamp" aria-pressed="true"><i></i>Light</button></div>
+    </div>
+    <article class="clip" id="clip" aria-live="polite"></article>
+    <div class="console">
+      <div class="knobs" id="knobs"></div>
+      <div class="chg"><p id="chg" aria-live="polite"></p><button id="reset">Put the accounts back</button></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="report">
+  <div class="hd"><h2>The full report</h2><p>Nineteen readings for <b id="rname"></b>. Open one for its sentence, why it matters, and where it can mislead you.</p></div>
+  <div id="rows"></div>
+</section>
+
+<section class="rule">
+  <div class="cols">
+    <div>
+      <h2>Two questions for every number</h2>
+      <p>Is it good in itself? Is it good for this kind of company, and next to its own past? The first answer picks the row and the second picks the column. Where they cross is the verdict.</p>
+      <div class="chips" id="mk" role="group" aria-label="Measure"></div>
+      <label class="rg">This company <b id="q1"></b><input type="range" id="x1" min="0" max="1000"></label>
+      <label class="rg">Rank among its peers <b id="q2"></b><input type="range" id="x2" min="0" max="100"></label>
+      <label class="rg">Its own five-year average <b id="q3"></b><input type="range" id="x3" min="0" max="1000"></label>
+    </div>
+    <div class="grid" id="grid" role="img"></div>
+  </div>
+  <p class="says" id="says" aria-live="polite"></p>
+  <p class="who"><span class="c1">The number in itself</span><span class="c2">Against its sector</span><span class="c3">Against its own past</span>Nobody typed the sentence. The rules put it together, and the same rules would do it for five hundred companies.</p>
+</section>
+
+<section class="blank">
+  <div class="cols">
+    <div class="split" id="split"><canvas id="s1" role="img" aria-label="Film of Harbour Street Bank with the unreadable parts left blank"></canvas><canvas id="s2" role="img" aria-label="The same film if every blank were scored as zero"></canvas><div class="bar" id="bar" role="slider" tabindex="0" aria-label="Drag between the two films" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
+    <div>
+      <h2>A blank is an answer</h2>
+      <p>A bank lives on borrowed money. Judge it by debt to equity and every healthy bank looks close to death. So the rules refuse eight of the nineteen readings for Harbour Street Bank, say why, and leave them out of the score.</p>
+      <div class="sc" id="sc"></div>
+      <p>Drag the bar across the film. On the other side of it, the same bank has been scored as if every blank were a zero.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mach">
+  <h2>Everyone gets the same diagnosis</h2>
+  <p>The cash-flow model can value four of these companies, and it calls all four too expensive. When a doctor finds the same illness in everybody, someone should check the machine. Its dial is set to a 12% discount rate. Move it.</p>
+  <canvas id="dcf" role="img" aria-label="Gap between the model's value and the share price for four companies as the discount rate changes"></canvas>
+  <div class="two"><label class="rg">Discount rate <b id="w1"></b><input type="range" id="d1" min="7" max="15" step="0.1"></label><label class="rg">Growth for ever after <b id="w2"></b><input type="range" id="d2" min="1" max="6" step="0.1"></label></div>
+  <div class="need" id="need"></div>
+  <p class="after" id="after"></p>
+</section>
+
+<section class="opin">
+  <div class="hd"><h2>A second opinion</h2><p>The same readings argue both sides. Every line names the number it rests on, so you can disagree with the number instead of the tone.</p></div>
+  <div class="chips" id="ok" role="group" aria-label="Patient"></div>
+  <div class="notes" id="notes"></div>
+</section>
+
+<section class="end">
+  <div class="cols">
+    <div><h2>What the machine cannot see</h2>
+    <p>Three lenses are not built yet: price risk, market trend and governance. They hold 30 of the 100 points in the score, so the score is worked out on the other 70 and says so.</p>
+    <p>No real company is on this page. The live data feed has to pass its own check first: a script that tests which fields the source fills and whether the rupee amounts come in the right units. Until then the films stay marked as training films.</p></div>
+    <ul><li>Seven engines, 61 tests, a FastAPI backend and a React front end in Python and TypeScript.</li><li>This page runs a JavaScript copy of the rules. It is compared with the Python on every reading here and on 60 altered companies.</li><li>The grade limits sit in one settings file, so an argument about a rule is an argument about one line.</li><li>For learning, not advice.</li></ul>
+  </div>
+  <p class="by">Akhand Raj</p>
+</section>
+</main>
+<script>/*SCRIPT*/</script>
+</body>
+</html>
