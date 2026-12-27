@@ -55,3 +55,7 @@ The design rules are in [the architecture document](docs/EEIP_MASTER_ARCHITECTUR
 [the interpretation spec](docs/EEIP_INTERPRET_SPEC_FINANCIAL.md).
 
 For learning, not advice.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). Data and fonts made by others keep their own terms.
